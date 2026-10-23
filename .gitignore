@@ -1,0 +1,9 @@
+# Compiled Object files
+*.o
+
+# Final kernel binaries
+*.bin
+*.elf
+
+# Emulator logs
+*.log
